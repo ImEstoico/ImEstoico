@@ -1,4 +1,4 @@
-# 🖐️ **¡Hola, soy Blas (Estoico)!** *(también conocido como "El Cojo")*  
+# 🖐️ **¡Hola, soy Estoico!** *(también conocido como "El Cojo")*  
 
 ---
 
