@@ -19,7 +19,7 @@ Desarrollador web en formación, apasionado del hardware y constructor de herram
 - ☁️ **Infraestructura & Despliegue**: Servidores Linux (Ubuntu/Debian), proxies inversos con **Nginx**, automatización CI/CD con **GitHub Actions** y arquitectura en **AWS** *(EC2, S3, EBS, IAM)*.
 - 🖥️ **Apps de Escritorio**: Creación de herramientas portables para Windows con **Electron**.
 
-### 🖥️ **Hardware & Setup**
+### 🖥️ **Hardware & Setup (mi punto fuerte) ** 
 - 🔧 **Montaje de ordenadores personalizados** y diagnóstico/reparación de equipos.  
 - 🌟 **Decoración y optimización de setups** (estética minimalista, oscura y limpia).  
 - 🚀 **Overclocking** para exprimir el rendimiento al máximo.  
